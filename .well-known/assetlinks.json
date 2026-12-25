@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.namcom.laviem",
+      "sha256_cert_fingerprints": ["B4:2B:A5:90:50:AF:E5:12:DB:1E:70:A8:0E:C3:82:AF:E3:5D:F3:A3:C8:81:92:37:47:8E:5D:E0:9E:84:2B:10"]
+    }
+  }
+]
